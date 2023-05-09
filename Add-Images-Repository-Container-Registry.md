@@ -9,3 +9,7 @@ COLETAR O NUMERO DA "SUBSRIPTION" ACIMA NO CONTAINER REGISTRY
 [F8080038@azrlnx0373 ~]$ az acr scope-map update -n mdmprd-scope -r acrcorpsharedeng  --add-repository mdmprd/impact23/cmdb/mysqld-exporter content/delete content/read content/write metadata/read metadata/write
 
 [F8080038@azrlnx0373 ~]$ az acr scope-map update -n mdmprd-scope -r acrcorpsharedeng  --add-repository mdmprd/impact23/cmdb/maxctrl-exporter content/delete content/read content/write metadata/read metadata/write \</code></pre>
+
+#### LISTAR TODAS IMAGES;
+
+<pre><code>[F8080038@azrlnx0373 ~]$ az acr scope-map list --registry acrcorpsharedeng --resource-group rg-br-engshared-shared-aks</code></pre>
